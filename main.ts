@@ -11,8 +11,8 @@ input.onButtonPressed(Button.AB, function () {
     if (Wheels_in_motion == 0) {
         Speed_Setting += 1
     } else if (Wheels_in_motion == 1 && Speed_Setting == 1) {
-        music.play(music.tonePlayable(262, music.beat(BeatFraction.Whole)), music.PlaybackMode.UntilDone)
-        music.play(music.tonePlayable(147, music.beat(BeatFraction.Whole)), music.PlaybackMode.UntilDone)
+        music.play(music.tonePlayable(156, music.beat(BeatFraction.Whole)), music.PlaybackMode.UntilDone)
+        music.play(music.tonePlayable(131, music.beat(BeatFraction.Whole)), music.PlaybackMode.UntilDone)
     } else if (Setting_Direction == 1 && Wheels_in_motion == 1) {
         Speed_Setting += -1
     } else if (Setting_Direction == 0 && Wheels_in_motion == 1) {
